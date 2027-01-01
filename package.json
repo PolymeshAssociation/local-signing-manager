@@ -60,10 +60,10 @@
     "access": "public"
   },
   "dependencies": {
-    "@polkadot/api": "16.5.2",
-    "@polkadot/util": "13.5.9",
-    "@polkadot/util-crypto": "13.5.9",
-    "@polymeshassociation/signing-manager-types": "3.7.1"
+    "@polkadot/api": "17.0.2",
+    "@polkadot/util": "14.0.3",
+    "@polkadot/util-crypto": "14.0.3",
+    "@polymeshassociation/signing-manager-types": "4.0.0"
   },
   "packageManager": "yarn@4.14.1",
   "repository": {
